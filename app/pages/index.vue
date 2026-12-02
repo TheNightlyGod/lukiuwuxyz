@@ -416,7 +416,7 @@ const projects = [
     ],
     year: '2026-ATM',
     image: '/luni.jpg?ver=general',
-    link: 'https://t.me/lunioff_bot',
+    link: 'https://luni.lukiuwu.xyz',
     active: true
   },
   {
@@ -457,7 +457,7 @@ const projects = [
       { name: 'Swift', icon: 'mdi:language-swift' },
       { name: 'Rust', icon: 'mdi:language-rust' },
     ],
-    year: '2026',
+    year: '2026-ATM',
     image: 'https://raw.githubusercontent.com/TheNightlyGod/WallpaperMachine-intel/refs/heads/main/App/Resources/Assets.xcassets/AppIconDay.imageset/day.png',
     link: 'https://github.com/TheNightlyGod/WallpaperMachine-intel',
     active: true
@@ -474,7 +474,7 @@ const projects = [
     year: '2026',
     image: 'https://raw.githubusercontent.com/TheNightlyGod/Attesor/refs/heads/main/manager/attesor-icon.png',
     link: 'https://github.com/TheNightlyGod/Attesor',
-    active: true
+    frozen: true
   },
   {
     title: 'WebStream-VR',
@@ -484,7 +484,7 @@ const projects = [
       { name: 'Kotlin', icon: 'mdi:language-kotlin' },
       { name: 'JavaScript', icon: 'mdi:language-javascript' },
     ],
-    year: '2026',
+    year: '2026-ATM',
     image: 'https://raw.githubusercontent.com/TheNightlyGod/WebStream-VR/refs/heads/main/app/src/main/assets/web/android-chrome-192x192.png',
     link: 'https://github.com/TheNightlyGod/WebStream-VR',
     active: true
@@ -501,26 +501,7 @@ const projects = [
     year: '2026',
     image: 'https://raw.githubusercontent.com/TheNightlyGod/Shizuku-quest/refs/heads/master/manager/src/main/res/mipmap-xxhdpi/ic_launcher.png',
     link: 'https://github.com/TheNightlyGod/Shizuku-quest',
-    active: true
-  },
-  {
-    title: 'botikboot',
-    domain: 'Bot for Twitch',
-    description: 'This bot is currently under development. Its launch will be announced on the Telegram channel.',
-    tags: [
-      { name: 'Python', icon: 'mdi:language-python' },
-      { name: 'PostgreSQL', icon: 'bxl:postgresql' },
-      { name: 'FastAPI', icon: 'bxl:fastapi' },
-      { name: 'Docker', icon: 'bxl:docker' },
-      { name: 'TypeScript', icon: 'bxl:typescript' },
-      { name: 'Nuxt', icon: 'mdi:nuxt' },
-      { name: 'Vue', icon: 'bxl:vuejs' },
-      { name: 'C++', icon: 'mdi:language-cpp' },
-    ],
-    year: 'TBA',
-    image: '/botikboot.png',
-    link: 'https://t.me/lukioff/335',
-    active: true
+    frozen: true
   },
 ]
 
@@ -859,6 +840,18 @@ const handleTouchMove = (e: TouchEvent) => {
     }
   }
 }
+
+useSeoMeta({
+  title: 'yee luki site...',
+  description: 'My name is Daniil, or Luki, or TheNightlyGod. I’m a 17-year-old guy who does programming.',
+  ogTitle: 'yee luki site...',
+  ogDescription: 'My name is Daniil, or Luki, or TheNightlyGod. I’m a 17-year-old guy who does programming.',
+  ogImage: '/3d.png',
+  ogUrl: 'https://lukiuwu.xyz/',
+  ogType: 'website',
+  twitterCard: 'summary_large_image',
+  robots: 'index, follow'
+})
 
 onMounted(() => {
   window.addEventListener('wheel', handleGlobalWheel, { passive: false })
